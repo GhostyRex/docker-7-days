@@ -1,0 +1,295 @@
+{
+  "_notes": [
+    "No lecture has a video yet. When recordings exist, add video_id (or video_url) to each lecture and import with --update --include-video.",
+    "Module 00 is the introduction (the overview deck and the setup). Each other series is one day of the crash course, in the order of the written lesson notes in the course repository.",
+    "The first lecture of every series is marked is_preview, following python-built-in-functions.json. Remove is_preview to keep a lecture for paying students only.",
+    "Module 00 has two setup lectures (Setup A: Docker Engine in Ubuntu on WSL; Setup B: Docker Desktop on Windows with PowerShell). The platform has no branching, so the lecture titles and the overview deck tell students to watch only the one that matches their computer, and never both.",
+    "Placeholders to confirm before import: course order, icon, accent, is_free, and every minutes value (they are planning estimates, not measured recordings)."
+  ],
+  "course": {
+    "slug": "docker-in-7-days",
+    "title": "Docker in 7 Days",
+    "tagline": "Put a real backend and its PostgreSQL database in containers in 7 days, finishing every day with something that runs.",
+    "summary": "A practical crash course that takes Workbase, the API from FastAPI in 14 Days, and packages it with Docker. You write the Dockerfile, move from SQLite to PostgreSQL, keep your data in volumes, run everything with Docker Compose and back the database up and restore it. You work on Ubuntu in WSL or on Docker Desktop for Windows, and you finish with a project on GitHub that starts with one command.",
+    "level": "intermediate",
+    "order": 8,
+    "icon": "bi-box-seam",
+    "accent": "#2496ED",
+    "tags": [
+      "docker",
+      "docker-compose",
+      "postgresql",
+      "containers",
+      "devops",
+      "backend",
+      "fastapi",
+      "crash-course"
+    ],
+    "is_free": true,
+    "status": "coming_soon"
+  },
+  "series": [
+    {
+      "title": "Module 00: Start here",
+      "slug": "module-00-start-here",
+      "summary": "Everything you need before Day 1: what the course covers, which of the two supported setups to use, how to install Docker on it and check that it works, and how to get the project and follow the daily routine.",
+      "order": 1,
+      "lectures": [
+        {
+          "title": "Course overview, and what you should know first",
+          "minutes": 11,
+          "is_preview": true,
+          "order": 1
+        },
+        {
+          "title": "Choose your setup: Ubuntu in WSL, or Docker Desktop on Windows",
+          "minutes": 6,
+          "order": 2
+        },
+        {
+          "title": "Setup A: Docker Engine in Ubuntu (WSL)",
+          "minutes": 14,
+          "order": 3
+        },
+        {
+          "title": "Setup B: Docker Desktop on Windows (PowerShell)",
+          "minutes": 12,
+          "order": 4
+        },
+        {
+          "title": "Get the project and learn the daily routine",
+          "minutes": 8,
+          "order": 5
+        }
+      ]
+    },
+    {
+      "title": "Day 1: Containers, images and your first commands",
+      "slug": "day-01-containers-images-and-your-first-commands",
+      "summary": "You can start, inspect and remove containers, and you have run a PostgreSQL server with a single command.",
+      "order": 2,
+      "lectures": [
+        {
+          "title": "What containers are, and the problem they solve",
+          "minutes": 12,
+          "is_preview": true,
+          "order": 1
+        },
+        {
+          "title": "Images and containers: running your first one",
+          "minutes": 15,
+          "order": 2
+        },
+        {
+          "title": "Ports, logs and exec: reaching into a running container",
+          "minutes": 15,
+          "order": 3
+        },
+        {
+          "title": "Cleaning up, and running PostgreSQL by hand",
+          "minutes": 15,
+          "order": 4
+        }
+      ]
+    },
+    {
+      "title": "Day 2: A Dockerfile for Workbase",
+      "slug": "day-02-a-dockerfile-for-workbase",
+      "summary": "Workbase runs from an image you built yourself, configured from the outside, and you have seen why a SQLite file inside a container is not enough.",
+      "order": 3,
+      "lectures": [
+        {
+          "title": "The anatomy of a Dockerfile",
+          "minutes": 12,
+          "is_preview": true,
+          "order": 1
+        },
+        {
+          "title": "Layers and the build cache",
+          "minutes": 15,
+          "order": 2
+        },
+        {
+          "title": ".dockerignore, and keeping secrets out of the image",
+          "minutes": 10,
+          "order": 3
+        },
+        {
+          "title": "Building and running Workbase, configured from outside",
+          "minutes": 15,
+          "order": 4
+        },
+        {
+          "title": "Your database disappears with the container",
+          "minutes": 12,
+          "order": 5
+        }
+      ]
+    },
+    {
+      "title": "Day 3: Connecting Workbase to PostgreSQL",
+      "slug": "day-03-connecting-workbase-to-postgresql",
+      "summary": "Workbase and PostgreSQL run as two containers on one network, and the database structure is built by Alembic.",
+      "order": 4,
+      "lectures": [
+        {
+          "title": "PostgreSQL basics: servers, databases, roles and connection URLs",
+          "minutes": 15,
+          "is_preview": true,
+          "order": 1
+        },
+        {
+          "title": "Containers talking to containers: networks and service names",
+          "minutes": 15,
+          "order": 2
+        },
+        {
+          "title": "Pointing Workbase at PostgreSQL",
+          "minutes": 15,
+          "order": 3
+        },
+        {
+          "title": "Running migrations in a container",
+          "minutes": 12,
+          "order": 4
+        },
+        {
+          "title": "Reading connection errors, and the localhost mistake",
+          "minutes": 12,
+          "order": 5
+        }
+      ]
+    },
+    {
+      "title": "Day 4: Volumes, persistence and backups",
+      "slug": "day-04-volumes-persistence-and-backups",
+      "summary": "Your data survives removing and recreating containers, and you can back up and restore the database.",
+      "order": 5,
+      "lectures": [
+        {
+          "title": "Where container data lives, and why it disappears",
+          "minutes": 10,
+          "is_preview": true,
+          "order": 1
+        },
+        {
+          "title": "Named volumes: keeping your database",
+          "minutes": 15,
+          "order": 2
+        },
+        {
+          "title": "Bind mounts, and what differs between your two setups",
+          "minutes": 15,
+          "order": 3
+        },
+        {
+          "title": "Backing up and restoring with pg_dump",
+          "minutes": 15,
+          "order": 4
+        },
+        {
+          "title": "The restore drill: destroy it, then recover it",
+          "minutes": 12,
+          "order": 5
+        }
+      ]
+    },
+    {
+      "title": "Day 5: Docker Compose",
+      "slug": "day-05-docker-compose",
+      "summary": "One command starts Workbase and PostgreSQL in the right order, builds the database, and keeps your data.",
+      "order": 6,
+      "lectures": [
+        {
+          "title": "From long commands to one file, and the daily commands",
+          "minutes": 15,
+          "is_preview": true,
+          "order": 1
+        },
+        {
+          "title": "The compose.yaml for Workbase and PostgreSQL",
+          "minutes": 15,
+          "order": 2
+        },
+        {
+          "title": "Environment variables and secrets in Compose",
+          "minutes": 12,
+          "order": 3
+        },
+        {
+          "title": "Healthchecks and start order: started is not ready",
+          "minutes": 15,
+          "order": 4
+        },
+        {
+          "title": "Migrations as a one-time service",
+          "minutes": 12,
+          "order": 5
+        }
+      ]
+    },
+    {
+      "title": "Day 6: A better image and a development workflow",
+      "slug": "day-06-a-better-image-and-a-development-workflow",
+      "summary": "A smaller and safer image, tests that run in a container, a development setup with live changes, and an app that survives a database restart.",
+      "order": 7,
+      "lectures": [
+        {
+          "title": "Multi-stage builds and smaller images",
+          "minutes": 15,
+          "is_preview": true,
+          "order": 1
+        },
+        {
+          "title": "Running as a non-root user",
+          "minutes": 10,
+          "order": 2
+        },
+        {
+          "title": "Running the tests in a container",
+          "minutes": 12,
+          "order": 3
+        },
+        {
+          "title": "Developing with live changes on both setups",
+          "minutes": 15,
+          "order": 4
+        },
+        {
+          "title": "When the database restarts",
+          "minutes": 12,
+          "order": 5
+        }
+      ]
+    },
+    {
+      "title": "Day 7: The final project and the clean-clone check",
+      "slug": "day-07-the-final-project-and-the-clean-clone-check",
+      "summary": "A Docker README that a stranger can follow, a smoke test that runs as a container, and a check that proves the committed project starts from a clean clone on your setup.",
+      "order": 8,
+      "lectures": [
+        {
+          "title": "What a stranger needs: the Docker README",
+          "minutes": 15,
+          "is_preview": true,
+          "order": 1
+        },
+        {
+          "title": "A smoke test that runs as a container",
+          "minutes": 12,
+          "order": 2
+        },
+        {
+          "title": "The final check, from a clean clone",
+          "minutes": 15,
+          "order": 3
+        },
+        {
+          "title": "Where to go next: registries, CI/CD and deployment",
+          "minutes": 10,
+          "order": 4
+        }
+      ]
+    }
+  ]
+}
