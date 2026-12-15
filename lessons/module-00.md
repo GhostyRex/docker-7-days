@@ -2,6 +2,8 @@
 
 Lecture 1 uses the overview deck, `Docker-in-7-Days-overview.pptx`. Lectures 2 to 5 and the capstone are below. Every command here is the one a student types.
 
+If the overview deck is not available yet, skip Lecture 1 and start at Lecture 2. Come back to Lecture 1 when the deck is ready; the later lectures do not depend on it.
+
 **This course supports two setups on Windows.** You choose one in Lecture 2 and follow only its lectures:
 
 | | Setup A | Setup B |

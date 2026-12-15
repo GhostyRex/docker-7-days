@@ -1,7 +1,7 @@
 # Setup B student setup (Docker Desktop on Windows, used from PowerShell).
 # Checks your environment and Docker, clones the course repo, creates your work branch
 # and installs the daily helper scripts. Run in Windows PowerShell (not as Administrator):
-#   powershell -ExecutionPolicy Bypass -File .\scripts\student-setup.ps1
+#   powershell -ExecutionPolicy Bypass -File .\student-setup.ps1
 # Keep this file ASCII only: Windows PowerShell 5.1 misreads other characters.
 
 $GhUser = "GhostyRex"

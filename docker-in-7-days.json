@@ -60,6 +60,11 @@
           "title": "Get the project and learn the daily routine",
           "minutes": 8,
           "order": 5
+        },
+        {
+          "title": "Module 00 capstone: check your whole setup",
+          "minutes": 8,
+          "order": 6
         }
       ]
     },
