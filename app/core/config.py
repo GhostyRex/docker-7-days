@@ -17,7 +17,7 @@ class Settings(BaseSettings):
     @classmethod
     def reject_placeholder(cls, value: str) -> str:
         if value.startswith("change-me"):
-            raise ValueError("Set a real SECRET_KEY in .env (see the Day 8 lesson)")
+            raise ValueError("Set a real SECRET_KEY (in .env, or as an environment variable)")
         return value
 
 

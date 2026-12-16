@@ -137,7 +137,7 @@ That is why `DATABASE_URL` is a setting: moving to PostgreSQL is a configuration
 
 | Problem | Fix |
 | --- | --- |
-| `Set a real SECRET_KEY in .env` | Run the `sed` command from the quick start |
+| `Set a real SECRET_KEY` | Run the `sed` command from the quick start, or set the `SECRET_KEY` environment variable |
 | `no such table` | Run `alembic upgrade head` |
 | `401 Not authenticated` | Log in, then click **Authorize** in `/docs` |
 | Tests are slow | Run `python -m pytest --durations=5` and look at the top of the list |

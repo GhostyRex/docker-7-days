@@ -7,3 +7,4 @@ __pycache__/
 *.sqlite3
 .coverage
 htmlcov/
+/docker-in-7-days.json
